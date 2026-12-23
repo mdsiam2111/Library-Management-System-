@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Library Management System</h1>
+        <p>Manage Your Library Easily</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Dashboard</h2>
+
+        <div class="stats">
+            <div class="card">
+                <h3>Total Books</h3>
+                <p id="totalBooks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Issued Books</h3>
+                <p id="issuedBooks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Books</h3>
+                <p id="availableBooks">0</p>
+            </div>
+        </div>
+
+        <h2>Add New Book</h2>
+
+        <div class="form">
+            <input type="text" id="bookName"
+                placeholder="Enter Book Name">
+
+            <input type="text" id="author"
+                placeholder="Enter Author Name">
+
+            <input type="text" id="bookId"
+                placeholder="Enter Book ID">
+
+            <button onclick="addBook()">Add Book</button>
+        </div>
+
+        <h2>Book List</h2>
+
+        <input type="text" id="search"
+            placeholder="Search Book..."
+            oninput="displayBooks()">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Book ID</th>
+                    <th>Book Name</th>
+                    <th>Author</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="bookList"></tbody>
+        </table>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Library Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
